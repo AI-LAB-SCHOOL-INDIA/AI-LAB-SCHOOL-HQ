@@ -1,120 +1,144 @@
-# Contributing to AI LAB SCHOOL INDIA 🇮🇳
+# 🤝 Contributing to AI LAB SCHOOL INDIA
 
-Thank you for your interest in contributing to AI LAB SCHOOL INDIA!
+Thank you for your interest in contributing!
 
-We welcome students, researchers, developers, educators and independent AI enthusiasts from India and around the world.
+**AI LAB SCHOOL INDIA** is an AI research, development, education and innovation initiative of **SRDigitalTelugu — Telugu Developer Community**. We welcome students, developers, researchers, educators and AI enthusiasts who want to contribute constructively.
 
-Our goal is to build an open, collaborative and responsible AI research ecosystem.
+You do not need to be an organization member to contribute to a public repository. Please follow the rules of the specific repository and project.
 
-## 1. Who Can Contribute?
+---
 
-Anyone interested in artificial intelligence can participate.
+## 🌍 1. Who Can Contribute?
 
-You can contribute as:
+Anyone interested in responsible AI work can participate, including:
 
-- AI developer
-- Independent model creator
-- Student or learner
-- Researcher
-- Dataset contributor
-- Documentation contributor
-- Open-source developer
-- AI enthusiast
+- 🎓 Students and learners
+- 🧑‍💻 Developers and engineers
+- 🔬 Researchers and educators
+- 🧠 Independent AI model creators
+- 🗂️ Dataset and documentation contributors
+- 🌱 Open-source contributors and AI enthusiasts
 
-## 2. Ways to Contribute
+## 🚀 2. Ways to Contribute
 
-You can contribute through:
+You can help by:
 
-- Developing independent AI models.
-- Improving existing AI projects.
-- Sharing research and experiments.
-- Improving documentation.
-- Developing evaluation benchmarks.
-- Contributing datasets with appropriate rights and provenance.
-- Reporting bugs and suggesting improvements.
-- Helping other community members.
+- Developing or improving AI models and tools.
+- Sharing research, experiments and reproducible results.
+- Improving code, tests and documentation.
+- Reporting bugs and suggesting features.
+- Developing evaluation methods and benchmarks.
+- Documenting datasets and their provenance.
+- Creating tutorials and learning resources.
+- Helping answer questions in public Discussions.
 
-## 3. Submitting Independent AI Models
+## 🧭 3. Before You Start
 
-Developers can propose their independently developed models for inclusion in our AI Model Registry.
+1. Read the repository's `README.md`.
+2. Read its license and contribution instructions.
+3. Search existing Issues and Discussions to avoid duplicate work.
+4. For a significant change, open an issue or discussion first.
+5. Never include passwords, API keys, private data or confidential material in a commit or issue.
 
-Please provide:
+## 💻 4. Code Contributions
 
-- Model name and description.
-- Original creator or development team.
-- GitHub repository or project link.
-- Model architecture and intended purpose.
-- Training methodology, where available.
-- Dataset sources and provenance.
-- Model license.
-- Evaluation results and known limitations.
+For a typical code contribution:
 
-Submission does not guarantee acceptance or endorsement.
+1. Fork the public repository.
+2. Clone your fork.
+3. Create a descriptive branch.
+4. Make focused changes.
+5. Add or update tests where appropriate.
+6. Run relevant checks and report the results accurately.
+7. Commit your work with a clear message.
+8. Open a pull request against the original repository.
+9. Explain the problem, the change, testing performed and any limitations.
+10. Respond respectfully to review feedback.
 
-## 4. Code Contributions
+A pull request is reviewed before it is merged. Submission does not guarantee acceptance.
 
-For code contributions:
+## 🧠 5. Independent AI Model Submissions
 
-1. Fork the relevant public repository.
-2. Create a separate branch.
-3. Make your changes.
-4. Test your work.
-5. Submit a pull request with a clear explanation.
+Creators may propose independently developed models or projects for possible inclusion in a model directory or showcase.
 
-Maintainers will review submissions before merging.
+Please provide as much of the following as applies:
 
-## 5. Research Integrity
+- **Model name and summary**
+- **Original creator(s) or team**
+- **Project and source-code links**
+- **Intended purpose and intended users**
+- **Architecture and model details**
+- **Training or development methodology**
+- **Dataset sources, permissions and provenance**
+- **Model, code and dataset licenses**
+- **Evaluation methods and results**
+- **Known limitations, risks and safety considerations**
+- **Instructions for reproducing or testing the work**, where possible
 
-All contributors must:
+Do not claim a model was trained, evaluated or independently verified unless you have evidence supporting that claim. Clearly label estimates, preliminary results and unverified statements.
 
-- Provide truthful research information.
-- Preserve original source attribution.
-- Document dataset provenance.
-- Avoid fabricated training or evaluation results.
-- Respect licenses and intellectual property.
-- Clearly identify experimental and unverified claims.
+A submission may be returned for clarification, listed as experimental, declined or accepted for a particular directory or showcase. Listing does not automatically mean endorsement or certification.
 
-## 6. Ownership and Recognition
+## 🗃️ 6. Dataset Contributions
 
-Contributors retain ownership of their independently created work, subject to the applicable licenses and agreements.
+Before proposing a dataset, document:
 
-Please clearly identify original creators and collaborators.
+- Its source and collection method.
+- The rights or permission that allow its use.
+- Its license and redistribution conditions.
+- Relevant collection dates and transformations.
+- Known gaps, biases and limitations.
+- Privacy or sensitive-data considerations.
 
-Meaningful accepted contributions may be documented in our public contributor records and research showcases.
+Do not upload personal, confidential, restricted or unlawfully obtained data. Large datasets should generally be hosted through an appropriate data platform rather than committed directly to Git.
 
-Submitting work does not automatically transfer its ownership to AI LAB SCHOOL INDIA.
+## 🔬 7. Research Integrity
 
-## 7. Responsible Contributions
+All contributors are expected to:
 
-Do not submit:
+- Report experiments and results truthfully.
+- Preserve relevant logs and evidence.
+- Credit sources, tools and collaborators.
+- Distinguish original work from reused work.
+- Document unsuccessful experiments where relevant.
+- Avoid fabricated results, citations or benchmark scores.
+- Disclose material limitations and conflicts of interest.
+- Respect applicable licenses and research ethics.
 
-- Stolen or improperly licensed material.
-- Private or confidential information.
-- Malicious code.
-- Fabricated research evidence.
-- Datasets obtained without appropriate rights.
-- Work that violates applicable laws or community standards.
+## ©️ 8. Ownership, Licensing & Attribution
 
-## 8. Community Conduct
+Contributors retain rights to work they independently create, subject to applicable law, third-party rights, repository licenses and any separate written agreement.
 
-All contributors are expected to follow our CODE_OF_CONDUCT.md.
+By submitting a contribution, you confirm that you have the right to submit it and that you understand the applicable repository license and contribution terms. Do not assume that submitting a model transfers its ownership to AI LAB SCHOOL INDIA or SRDigitalTelugu.
 
-We encourage respectful discussions, constructive feedback and collaborative problem-solving.
+Please include accurate author and collaborator credits. Project maintainers should not remove or misrepresent original attribution.
 
-## 9. Questions and Collaboration
+## 🏅 9. Recognition
 
-Use GitHub Discussions for questions, project ideas, collaboration requests and community feedback.
+Meaningful accepted contributions may be acknowledged through:
 
-For project-specific technical issues, use the relevant repository's Issues section.
+- Repository contributor records.
+- Project documentation and release notes.
+- Model or research showcases.
+- Community announcements.
+- Contributor spotlights.
 
-## 10. Thank You
+Recognition is based on verifiable work and is not an academic qualification, employment offer or certification.
 
-Every meaningful contribution helps strengthen our research ecosystem.
+## 💬 10. Discussions, Issues & Support
 
-Whether you contribute one documentation improvement or develop an independent AI model, your work matters.
+Use GitHub Discussions for general questions, ideas and collaboration. Use Issues for actionable bugs and repository-specific tasks. Do not post sensitive information publicly.
 
-**Together, let's research, build, learn and advance AI.**
+## 🛡️ 11. Community Conduct
 
-🇮🇳 AI LAB SCHOOL INDIA
+All participation must follow [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md). Harassment, discrimination, threats, impersonation, plagiarism and deliberate misrepresentation are not acceptable.
 
-*Research. Build. Learn. Advance.*
+## 🙏 12. Thank You
+
+Every thoughtful contribution helps the community learn and improve.
+
+Whether you contribute a small documentation fix, a test, a research note or an independently developed AI model, we appreciate your effort.
+
+**🇮🇳 Research. Build. Learn. Advance.**
+
+*AI LAB SCHOOL INDIA — an initiative of SRDigitalTelugu.*
