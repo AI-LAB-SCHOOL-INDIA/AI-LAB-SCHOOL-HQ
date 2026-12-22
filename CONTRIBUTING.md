@@ -2,7 +2,7 @@
 
 Thank you for your interest in contributing!
 
-**AI LAB SCHOOL INDIA** is an AI research, development, education and innovation initiative of **SRDigitalTelugu — Telugu Developer Community**. We welcome students, developers, researchers, educators and AI enthusiasts who want to contribute constructively.
+**AI LAB SCHOOL INDIA** is an AI research, development, education and innovation initiative of **Sr Digital Telugu — Telugu Developer Community**. We welcome students, developers, researchers, educators and AI enthusiasts who want to contribute constructively.
 
 You do not need to be an organization member to contribute to a public repository. Please follow the rules of the specific repository and project.
 
@@ -109,7 +109,7 @@ All contributors are expected to:
 
 Contributors retain rights to work they independently create, subject to applicable law, third-party rights, repository licenses and any separate written agreement.
 
-By submitting a contribution, you confirm that you have the right to submit it and that you understand the applicable repository license and contribution terms. Do not assume that submitting a model transfers its ownership to AI LAB SCHOOL INDIA or SRDigitalTelugu.
+By submitting a contribution, you confirm that you have the right to submit it and that you understand the applicable repository license and contribution terms. Do not assume that submitting a model transfers its ownership to AI LAB SCHOOL INDIA or Sr Digital Telugu.
 
 Please include accurate author and collaborator credits. Project maintainers should not remove or misrepresent original attribution.
 
@@ -141,4 +141,4 @@ Whether you contribute a small documentation fix, a test, a research note or an 
 
 **🇮🇳 Research. Build. Learn. Advance.**
 
-*AI LAB SCHOOL INDIA — an initiative of SRDigitalTelugu.*
+*AI LAB SCHOOL INDIA — an initiative of Sr Digital Telugu.*
