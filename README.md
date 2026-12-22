@@ -2,18 +2,18 @@
 
 ### Research. Build. Learn. Advance.
 
-**An Open AI Research & Innovation Community**
+**An AI Research & Innovation Community**
 
 Welcome to the central headquarters of AI LAB SCHOOL INDIA.
 
-AI LAB SCHOOL INDIA is an AI research, development, education and innovation initiative of **SRDigitalTelugu — Telugu Developer Community**. This repository documents the initiative's mission, governance approach, community pathways, research principles and project directory.
+AI LAB SCHOOL INDIA is an AI research, development, education and innovation initiative of **Sr Digital Telugu — Telugu Developer Community**. This repository documents the initiative's mission, governance approach, community pathways, research principles and project directory.
 
 ---
 
 ## 🏛️ 1. Organizational Identity
 
 - **Initiative:** AI LAB SCHOOL INDIA
-- **Parent organization:** SRDigitalTelugu — Telugu Developer Community
+- **Parent organization:** Sr Digital Telugu — Telugu Developer Community
 - **Parent organization website:** https://srdigitaltelugu.in
 - **GitHub organization:** https://github.com/AI-LAB-SCHOOL-INDIA
 - **GitHub maintainer account:** [@techabbayi](https://github.com/techabbayi)
@@ -97,7 +97,7 @@ Attribution should reflect actual contributions. Contributors should be credited
 
 ## 🛡️ 9. Community Governance
 
-- The parent organization is SRDigitalTelugu.
+- The parent organization is Sr Digital Telugu.
 - AI LAB SCHOOL INDIA operates as its AI-focused initiative.
 - Organization owners and designated maintainers administer official repositories.
 - Public contributions are reviewed under the relevant repository guidelines.
@@ -122,5 +122,5 @@ We want to make AI learning, research and collaboration more accessible while ma
 ---
 
 🇮🇳 **AI LAB SCHOOL INDIA**  
-*An initiative of SRDigitalTelugu — Telugu Developer Community*  
+*An initiative of Sr Digital Telugu — Telugu Developer Community*  
 Website: https://srdigitaltelugu.in
