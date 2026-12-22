@@ -2,7 +2,7 @@
 
 ## 🌏 Our Commitment
 
-AI LAB SCHOOL INDIA is an AI research, development, education and innovation initiative of **SRDigitalTelugu — Telugu Developer Community**.
+AI LAB SCHOOL INDIA is an AI research, development, education and innovation initiative of **Sr Digital Telugu — Telugu Developer Community**.
 
 We are committed to providing a welcoming, respectful and constructive environment for everyone who participates in our community, regardless of background, experience, identity, nationality, education or level of technical expertise.
 
@@ -72,7 +72,7 @@ Individual repositories or events may publish additional rules. Those rules shou
 
 ## 🌱 Attribution
 
-This Code is maintained for AI LAB SCHOOL INDIA, an initiative of SRDigitalTelugu — Telugu Developer Community.
+This Code is maintained for AI LAB SCHOOL INDIA, an initiative of Sr Digital Telugu — Telugu Developer Community.
 
 **Our shared goal: a respectful, open and responsible environment for learning, research and AI innovation.**
 
