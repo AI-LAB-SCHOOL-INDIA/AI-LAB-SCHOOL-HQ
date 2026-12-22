@@ -1,128 +1,79 @@
-# Contributor Covenant Code of Conduct
+# 🛡️ Code of Conduct — AI LAB SCHOOL INDIA
 
-## Our Pledge
+## 🌏 Our Commitment
 
-We as members, contributors, and leaders pledge to make participation in our
-community a harassment-free experience for everyone, regardless of age, body
-size, visible or invisible disability, ethnicity, sex characteristics, gender
-identity and expression, level of experience, education, socio-economic status,
-nationality, personal appearance, race, religion, or sexual identity
-and orientation.
+AI LAB SCHOOL INDIA is an AI research, development, education and innovation initiative of **SRDigitalTelugu — Telugu Developer Community**.
 
-We pledge to act and interact in ways that contribute to an open, welcoming,
-diverse, inclusive, and healthy community.
+We are committed to providing a welcoming, respectful and constructive environment for everyone who participates in our community, regardless of background, experience, identity, nationality, education or level of technical expertise.
 
-## Our Standards
+We want people to be able to learn, ask questions, share ideas, develop AI projects and discuss research without harassment or intimidation.
 
-Examples of behavior that contributes to a positive environment for our
-community include:
+## 🤝 Expected Behavior
 
-* Demonstrating empathy and kindness toward other people
-* Being respectful of differing opinions, viewpoints, and experiences
-* Giving and gracefully accepting constructive feedback
-* Accepting responsibility and apologizing to those affected by our mistakes,
-  and learning from the experience
-* Focusing on what is best not just for us as individuals, but for the
-  overall community
+Community participants are expected to:
 
-Examples of unacceptable behavior include:
+- Be respectful, patient and constructive.
+- Welcome beginners and experienced contributors.
+- Give feedback about ideas and work without attacking people.
+- Credit original creators and collaborators.
+- Respect different viewpoints and experiences.
+- Communicate clearly and in good faith.
+- Protect privacy and avoid sharing confidential information.
+- Be honest about research methods, results and limitations.
+- Help keep discussions focused, accessible and useful.
 
-* The use of sexualized language or imagery, and sexual attention or
-  advances of any kind
-* Trolling, insulting or derogatory comments, and personal or political attacks
-* Public or private harassment
-* Publishing others' private information, such as a physical or email
-  address, without their explicit permission
-* Other conduct which could reasonably be considered inappropriate in a
-  professional setting
+## 🚫 Unacceptable Behavior
 
-## Enforcement Responsibilities
+The following behavior is not acceptable:
 
-Community leaders are responsible for clarifying and enforcing our standards of
-acceptable behavior and will take appropriate and fair corrective action in
-response to any behavior that they deem inappropriate, threatening, offensive,
-or harmful.
+- Harassment, bullying, threats or intimidation.
+- Discriminatory or hateful language and conduct.
+- Personal attacks, insults or deliberate humiliation.
+- Sexual harassment or unwanted sexual attention.
+- Doxxing or sharing private information without consent.
+- Trolling, persistent disruption or bad-faith targeting.
+- Impersonation or deliberate misrepresentation.
+- Plagiarism or knowingly false attribution.
+- Fabricating research, training or evaluation evidence.
+- Malicious code, spam or intentionally harmful contributions.
+- Retaliation against someone who raises a concern in good faith.
 
-Community leaders have the right and responsibility to remove, edit, or reject
-comments, commits, code, wiki edits, issues, and other contributions that are
-not aligned to this Code of Conduct, and will communicate reasons for moderation
-decisions when appropriate.
+## 🔬 Research and Technical Integrity
 
-## Scope
+Community members must not knowingly misrepresent model capabilities, evaluation results, dataset permissions, authorship or research provenance. Technical disagreement is welcome; dishonest or abusive conduct is not.
 
-This Code of Conduct applies within all community spaces, and also applies when
-an individual is officially representing the community in public spaces.
-Examples of representing our community include using an official e-mail address,
-posting via an official social media account, or acting as an appointed
-representative at an online or offline event.
+## 🧑‍⚖️ Moderation and Enforcement
 
-## Enforcement
+Repository maintainers and designated community moderators may take proportionate action when this Code is violated. Actions may include:
 
-Instances of abusive, harassing, or otherwise unacceptable behavior may be
-reported to the community leaders responsible for enforcement at
-GitHub Discussions.
-All complaints will be reviewed and investigated promptly and fairly.
+1. A private or public reminder of the relevant expectations.
+2. A warning and request to stop the behavior.
+3. Temporary limits on participation or content removal.
+4. A temporary suspension from community spaces.
+5. Removal from a community space or project for serious or repeated violations.
 
-All community leaders are obligated to respect the privacy and security of the
-reporter of any incident.
+Moderators should consider the context, severity, impact and available evidence. They should handle reports as discreetly as reasonably possible and avoid retaliation against people who report concerns in good faith.
 
-## Enforcement Guidelines
+## 📣 Reporting a Concern
 
-Community leaders will follow these Community Impact Guidelines in determining
-the consequences for any action they deem in violation of this Code of Conduct:
+If you experience or witness behavior that violates this Code, contact an AI LAB SCHOOL INDIA organization owner or designated maintainer privately through an available GitHub contact channel, or use the official contact channel published by the parent organization, SRDigitalTelugu:
 
-### 1. Correction
+https://srdigitaltelugu.in
 
-**Community Impact**: Use of inappropriate language or other behavior deemed
-unprofessional or unwelcome in the community.
+Please include relevant links, dates and context where safe to do so. Do not post private or sensitive details in a public issue or discussion.
 
-**Consequence**: A private, written warning from community leaders, providing
-clarity around the nature of the violation and an explanation of why the
-behavior was inappropriate. A public apology may be requested.
+Reports will be reviewed by an appropriate maintainer. We will make reasonable efforts to protect the privacy of people involved, but cannot promise absolute confidentiality in every circumstance.
 
-### 2. Warning
+## 🏛️ Scope
 
-**Community Impact**: A violation through a single incident or series
-of actions.
+This Code applies to AI LAB SCHOOL INDIA community spaces and project activities, including GitHub repositories, Issues, Discussions, pull requests and community events where this Code is adopted.
 
-**Consequence**: A warning with consequences for continued behavior. No
-interaction with the people involved, including unsolicited interaction with
-those enforcing the Code of Conduct, for a specified period of time. This
-includes avoiding interactions in community spaces as well as external channels
-like social media. Violating these terms may lead to a temporary or
-permanent ban.
+Individual repositories or events may publish additional rules. Those rules should be consistent with this Code.
 
-### 3. Temporary Ban
+## 🌱 Attribution
 
-**Community Impact**: A serious violation of community standards, including
-sustained inappropriate behavior.
+This Code is maintained for AI LAB SCHOOL INDIA, an initiative of SRDigitalTelugu — Telugu Developer Community.
 
-**Consequence**: A temporary ban from any sort of interaction or public
-communication with the community for a specified period of time. No public or
-private interaction with the people involved, including unsolicited interaction
-with those enforcing the Code of Conduct, is allowed during this period.
-Violating these terms may lead to a permanent ban.
+**Our shared goal: a respectful, open and responsible environment for learning, research and AI innovation.**
 
-### 4. Permanent Ban
-
-**Community Impact**: Demonstrating a pattern of violation of community
-standards, including sustained inappropriate behavior,  harassment of an
-individual, or aggression toward or disparagement of classes of individuals.
-
-**Consequence**: A permanent ban from any sort of public interaction within
-the community.
-
-## Attribution
-
-This Code of Conduct is adapted from the [Contributor Covenant][homepage],
-version 2.0, available at
-https://www.contributor-covenant.org/version/2/0/code_of_conduct.html.
-
-Community Impact Guidelines were inspired by [Mozilla's code of conduct
-enforcement ladder](https://github.com/mozilla/diversity).
-
-[homepage]: https://www.contributor-covenant.org
-
-For answers to common questions about this code of conduct, see the FAQ at
-https://www.contributor-covenant.org/faq. Translations are available at
-https://www.contributor-covenant.org/translations.
+🇮🇳 *Research. Build. Learn. Advance.*
